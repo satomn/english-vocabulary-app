@@ -1,0 +1,48 @@
+# Android Studioの設定ファイル
+/.idea/
+*.iml
+
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Gradle・Kotlinのキャッシュ
+.gradle/
+.gradle
+.kotlin/
+
+# ビルドによって生成されるファイル
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# PC固有の環境設定
+local.properties
+/local.properties
+
+# OS固有のファイル
+Thumbs.db
+.DS_Store
+
+# アプリの署名に使用する秘密鍵・設定
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# APIキー等の秘密情報
+secrets.properties
+.env
+.env.*
+
+# ビルド済みアプリ
+*.apk
+*.aab
